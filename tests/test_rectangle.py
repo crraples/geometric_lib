@@ -25,5 +25,5 @@ class RectangleTestCase(unittest.TestCase):
         self.assertFalse
 
     def test_negative_perimeter(self):
-        res = rectangle_perimeter(-2, 4, 8)
+        res = rectangle_perimeter(-2, 4)
         self.assertFalse
